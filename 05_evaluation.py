@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 5.1
 # File: 05_evaluation.py
 
 import pandas as pd

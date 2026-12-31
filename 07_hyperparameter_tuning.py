@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 7.1
 # File: 07_hyperparameter_tuning.py
 
 import pandas as pd

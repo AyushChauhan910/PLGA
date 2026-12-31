@@ -25,6 +25,22 @@ This project builds a **full ML pipeline** — from raw experimental data to int
 
 ---
 
+## 📈 Results
+
+Burst release in the first 24 hours, leave-one-out cross-validation on 25 formulations (from `results_burst.csv`):
+
+| Model | R² | RMSE (% released) | MAE (% released) |
+|---|---|---|---|
+| XGBoost | 0.867 | 3.78 | 2.97 |
+| Ridge (a=10) | 0.721 | 5.47 | 4.42 |
+| Random Forest | 0.710 | 5.58 | 4.17 |
+
+The sample is small, so read these as indicative.
+
+Scripts were written with help from an AI coding agent.
+
+---
+
 ## ✨ Key Features
 
 | Feature | Description |
@@ -32,7 +48,7 @@ This project builds a **full ML pipeline** — from raw experimental data to int
 | 🔍 **Deep EDA** | Scientific exploratory analysis with distribution plots, correlation heatmaps, and endcapping effect visualization |
 | ⚙️ **Feature Engineering** | Domain-informed transformations — log-scaled MW, LA:GA ratio encoding, polymer–drug interaction terms |
 | 🤖 **Multi-output Modeling** | Predicts full 18-point release curves as well as summary metrics (Burst, T50, T90) |
-| 🏆 **Model Benchmarking** | Compares Random Forest, Gradient Boosting, SVR, and ensemble strategies |
+| 🏆 **Model Benchmarking** | Compares Ridge, Lasso, ElasticNet, Random Forest, XGBoost and Gaussian Process models |
 | 📊 **SHAP Interpretability** | Feature importance via SHAP beeswarm and bar plots for scientific insight |
 | 🎛️ **Hyperparameter Tuning** | Automated cross-validated tuning for top-performing models |
 
@@ -144,7 +160,7 @@ The model draws from **five categories** of formulation descriptors:
 ### Prerequisites
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn scipy shap openpyxl
+pip install pandas numpy matplotlib seaborn scikit-learn xgboost scipy shap openpyxl
 ```
 
 ### Run the Pipeline

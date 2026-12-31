@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 2.2
 # File: 02_scientific_eda.py
 
 import pandas as pd

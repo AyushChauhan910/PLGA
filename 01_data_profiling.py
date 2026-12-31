@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 2.1
 # File: 01_data_profiling.py
 # Run: python 01_data_profiling.py
 

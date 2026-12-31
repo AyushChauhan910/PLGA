@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 8.1
 # File: 08_scientific_insights.py
 
 import pandas as pd

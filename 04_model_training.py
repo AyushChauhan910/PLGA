@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 4.1
 # File: 04_model_training.py
 # STRATEGY: LOO-CV is mandatory (n=25). Train all models on summary targets first.
 

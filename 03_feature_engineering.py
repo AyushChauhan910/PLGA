@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 3.1
 # File: 03_feature_engineering.py
 
 import pandas as pd

@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 4.2
 # File: 04b_multioutput_curve.py
 
 import pandas as pd

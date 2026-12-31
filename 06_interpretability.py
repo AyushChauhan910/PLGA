@@ -1,4 +1,3 @@
-# OpenCode Prompt — STEP 6.1
 # File: 06_interpretability.py
 
 import pandas as pd
