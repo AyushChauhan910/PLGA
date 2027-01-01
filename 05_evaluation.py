@@ -38,7 +38,9 @@ models = {
     'RF':            RandomForestRegressor(n_estimators=200, max_depth=4,
                                            min_samples_leaf=3, random_state=42),
     'XGBoost':       xgb.XGBRegressor(n_estimators=100, max_depth=3, learning_rate=0.05,
-                                       subsample=0.8, verbosity=0, random_state=42),
+                                       subsample=0.8, colsample_bytree=0.7,
+                                       reg_alpha=0.1, reg_lambda=1.0, random_state=42,
+                                       verbosity=0),
 }
 
 all_results = []

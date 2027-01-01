@@ -37,6 +37,8 @@ Burst release in the first 24 hours, leave-one-out cross-validation on 25 formul
 
 The sample is small, so read these as indicative.
 
+`05_evaluation_results.csv` (all four targets) was rerun on 1 January 2027 with the same XGBoost settings as `04_model_training.py`, using xgboost 3.5 and scikit-learn 1.10. XGBoost burst R² is 0.867 in both files; the other models differ in the third decimal place from `results_burst.csv` because of library versions. An earlier version of `05_evaluation.py` used fewer XGBoost settings and gave 0.841.
+
 Scripts were written with help from an AI coding agent.
 
 ---
